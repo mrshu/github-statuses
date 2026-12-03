@@ -881,7 +881,7 @@ incident_id,downtime_start,downtime_end,duration_minutes,source,title,impact
 31884249,2026-11-09T18:12:00Z,2026-11-09T18:59:00Z,47,updates,Incident with Actions and Checks API,critical
 31885980,2026-11-09T23:16:00Z,2026-11-10T00:05:00Z,49,updates,Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot,major
 31892604,2026-11-10T16:10:00Z,2026-11-10T17:55:00Z,105,updates,Incident with Git Operations and Pull Requests,critical
-31903493,2026-11-11T20:22:00Z,2026-11-11T20:26:00Z,4,updates,Incident with Webhooks,minor
+31903493,2026-11-11T20:05:00Z,2026-11-11T21:02:00Z,57,postmortem,Incident with Webhooks,minor
 31903699,2026-11-11T20:05:00Z,2026-11-11T21:02:00Z,57,postmortem,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical
 31914148,2026-11-12T17:59:00Z,2026-11-12T19:05:00Z,66,postmortem,Incident with Webhooks API,minor
 31914997,2026-11-12T19:36:00Z,2026-11-12T21:43:00Z,127,updates,Disruption with Email Delivery,minor
@@ -897,3 +897,9 @@ incident_id,downtime_start,downtime_end,duration_minutes,source,title,impact
 32044273,2026-11-25T15:55:00Z,2026-11-25T16:52:00Z,57,updates,Investigating degraded experiences across GitHub products,critical
 32050175,2026-11-25T21:30:00Z,2026-11-26T00:28:00Z,178,postmortem,LFS degradation for some customers,minor
 32083117,2026-11-29T03:22:00Z,2026-11-29T03:48:00Z,26,updates,Incident with Actions,minor
+32111586,2026-12-01T16:18:00Z,2026-12-01T16:59:00Z,41,updates,Temporary degradation of Copilot Connectors (Preview),minor
+32112752,2026-12-01T18:47:00Z,2026-12-01T20:27:00Z,100,updates,Intermittent Issues with Release Downloads,minor
+32114440,2026-12-01T21:27:00Z,2026-12-01T23:12:00Z,105,updates,Increased latency for GitHub notifications,major
+32121531,2026-12-02T12:18:00Z,2026-12-02T12:34:00Z,16,postmortem,Disruption with some GitHub services,minor
+32123429,2026-12-02T16:26:00Z,2026-12-02T20:51:00Z,265,updates,Incident with Webhooks and Actions,critical
+32126944,2026-12-02T22:24:00Z,2026-12-02T23:06:00Z,42,updates,Disruption with some GitHub services,minor
