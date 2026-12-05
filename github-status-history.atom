@@ -4,7 +4,7 @@
   <link rel="alternate" type="text/html" href="https://www.githubstatus.com"/>
   <link rel="self" type="application/atom+xml" href="https://www.githubstatus.com/history.atom"/>
   <title>GitHub Status - Incident History</title>
-  <updated>2026-12-04T04:39:20Z</updated>
+  <updated>2026-12-05T08:54:18Z</updated>
   <author>
     <name>GitHub</name>
   </author>
@@ -99,10 +99,10 @@
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32041052</id>
     <published>2026-11-25T12:03:55Z</published>
-    <updated>2026-11-25T12:03:55Z</updated>
+    <updated>2026-12-05T00:42:10Z</updated>
     <link rel="alternate" type="text/html" href="https://www.githubstatus.com/incidents/189rrqcfhc75"/>
     <title>MAI Code 2 Degredation</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;12:03&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;11:58&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We are experiencing degraded availability for the MAI Code 2 model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting 'Auto' to continue using Copilot. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;11:58&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating reports of degraded performance for Copilot AI Model Providers &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;12:03&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - On November 25, 2026, from 11:34 to 11:54 UTC, GitHub Copilot users experienced increased errors when using MAI Code 2. On average, 15.6% of requests failed, with a peak of 33.3%. Errors returned to normal by 11:55 UTC. Other models were not affected.&lt;br /&gt;&lt;br /&gt;Similar MAI Code 2 error spikes occurred at 08:41–09:05, 12:29–12:39, and 15:49–16:09 UTC. These were separate periods and are not included in the incident figures above.&lt;br /&gt;&lt;br /&gt;Bursts of anomalous traffic sent prompts that couldn't use cached data, overloading available processing capacity and causing requests to fail. Since this incident, we've added guardrails to handle anomalous usage, increased capacity, and adjusted capacity planning to leave more headroom. We're also adding alerts so we can catch this kind of overload sooner. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;11:58&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We are experiencing degraded availability for the MAI Code 2 model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting 'Auto' to continue using Copilot. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var='date'&gt;25&lt;/var&gt;, &lt;var data-var='time'&gt;11:58&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating reports of degraded performance for Copilot AI Model Providers &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32034821</id>
