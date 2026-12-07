@@ -43,7 +43,7 @@
     "https://www.githubstatus.com/incidents/jbhcrj5xtggx": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:11.321540Z",
+      "fetched_at": "2026-12-07T15:00:50.181487Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "1a626b7a59ed3ae9"
@@ -81,7 +81,7 @@
     "https://www.githubstatus.com/incidents/7p05r5610bqd": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:11.957490Z",
+      "fetched_at": "2026-12-07T15:00:50.691749Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "5e87ab6acfaab296"
@@ -89,7 +89,7 @@
     "https://www.githubstatus.com/incidents/r6j3fnl9j58q": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:12.537821Z",
+      "fetched_at": "2026-12-07T15:00:51.131830Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d887c4c8c1706322"
@@ -97,7 +97,7 @@
     "https://www.githubstatus.com/incidents/wg7n9ns64dsd": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:13.142012Z",
+      "fetched_at": "2026-12-07T15:00:51.330783Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -117,7 +117,7 @@
     "https://www.githubstatus.com/incidents/m8ntcjv1w4pr": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:13.769597Z",
+      "fetched_at": "2026-12-07T15:00:51.835533Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8f8c9c077432ba41"
@@ -125,7 +125,7 @@
     "https://www.githubstatus.com/incidents/4s0n40wj3l02": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:14.464633Z",
+      "fetched_at": "2026-12-07T15:00:52.333624Z",
       "components_gliner": [
         "Actions"
       ],
@@ -151,7 +151,7 @@
     "https://www.githubstatus.com/incidents/x07y6vhlvqg2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:15.103216Z",
+      "fetched_at": "2026-12-07T15:00:52.825613Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "09c935048ec4a542"
@@ -187,7 +187,7 @@
     "https://www.githubstatus.com/incidents/135x076mn3tf": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:15.703194Z",
+      "fetched_at": "2026-12-07T15:00:53.332124Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "ef493daf262870d7"
@@ -216,7 +216,7 @@
     "https://www.githubstatus.com/incidents/flt2rxl1dg1t": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:16.255780Z",
+      "fetched_at": "2026-12-07T15:00:53.764120Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a401a847fe159c78"
@@ -295,7 +295,7 @@
     "https://www.githubstatus.com/incidents/yz50lpc8d4xq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:16.872428Z",
+      "fetched_at": "2026-12-07T15:00:54.314013Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "bf360cd2dfca26ed"
@@ -303,7 +303,7 @@
     "https://www.githubstatus.com/incidents/fpkvkrdmh033": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:17.357330Z",
+      "fetched_at": "2026-12-07T15:00:54.978357Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -358,7 +358,7 @@
     "https://www.githubstatus.com/incidents/cyf5mhwh42tt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:17.811384Z",
+      "fetched_at": "2026-12-07T15:00:55.571291Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "99a7cc0c0e2dea10"
@@ -373,7 +373,7 @@
     "https://www.githubstatus.com/incidents/vhzbr55p9jtx": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:18.317742Z",
+      "fetched_at": "2026-12-07T15:00:56.080093Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -381,7 +381,7 @@
     "https://www.githubstatus.com/incidents/7s7z64qbl194": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:18.856738Z",
+      "fetched_at": "2026-12-07T15:00:56.508499Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b0f60f74b28b38b9"
@@ -389,7 +389,7 @@
     "https://www.githubstatus.com/incidents/thpkk85p1sjy": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:19.410134Z",
+      "fetched_at": "2026-12-07T15:00:57.085230Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "529b7ae7cf13a644"
@@ -397,7 +397,7 @@
     "https://www.githubstatus.com/incidents/mr6vzllykhmw": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:20.059219Z",
+      "fetched_at": "2026-12-07T15:00:57.298157Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "02f14e31ba160497"
@@ -412,7 +412,7 @@
     "https://www.githubstatus.com/incidents/d3t3d2jn3b0j": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:20.695320Z",
+      "fetched_at": "2026-12-07T15:00:57.697615Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d6875b96718c0566"
@@ -420,7 +420,7 @@
     "https://www.githubstatus.com/incidents/6xn7r7hhrq72": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:21.285711Z",
+      "fetched_at": "2026-12-07T15:00:58.313487Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9d24e523ddcc0a16"
@@ -435,7 +435,7 @@
     "https://www.githubstatus.com/incidents/mdfybxmvbp0z": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:22.075511Z",
+      "fetched_at": "2026-12-07T15:00:58.736960Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -468,7 +468,7 @@
     "https://www.githubstatus.com/incidents/jfvgcls9swln": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:22.602926Z",
+      "fetched_at": "2026-12-07T15:00:58.927726Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "df07b60c54cb3101"
@@ -476,7 +476,7 @@
     "https://www.githubstatus.com/incidents/0r3t35cbghdy": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:23.190626Z",
+      "fetched_at": "2026-12-07T15:00:59.496950Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d7c9f63cad7e252c"
@@ -484,7 +484,7 @@
     "https://www.githubstatus.com/incidents/jmfzh1p2yrg2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:23.865330Z",
+      "fetched_at": "2026-12-07T15:01:00.077397Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -521,7 +521,7 @@
     "https://www.githubstatus.com/incidents/7hdyxpt7sdzm": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:24.413438Z",
+      "fetched_at": "2026-12-07T15:01:00.458470Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6529b5e05a2ea98a"
@@ -539,7 +539,7 @@
     "https://www.githubstatus.com/incidents/jvyb8cp9h0lh": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:24.999150Z",
+      "fetched_at": "2026-12-07T15:01:00.990266Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "96ee083696ae24ef"
@@ -577,7 +577,7 @@
     "https://www.githubstatus.com/incidents/gxf0jzns6rn2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:25.646097Z",
+      "fetched_at": "2026-12-07T15:01:01.634700Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -592,7 +592,7 @@
     "https://www.githubstatus.com/incidents/kpv13bbn84n5": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:26.229712Z",
+      "fetched_at": "2026-12-07T15:01:02.162482Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -604,7 +604,7 @@
     "https://www.githubstatus.com/incidents/hjylhb7b8zcq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:26.845596Z",
+      "fetched_at": "2026-12-07T15:01:02.706062Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "1616c62071738f76"
@@ -612,7 +612,7 @@
     "https://www.githubstatus.com/incidents/pzrqw1n5ynw3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:27.465314Z",
+      "fetched_at": "2026-12-07T15:01:03.220227Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -624,7 +624,7 @@
     "https://www.githubstatus.com/incidents/3nn1p9h5b76h": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:27.952060Z",
+      "fetched_at": "2026-12-07T15:01:03.637741Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "62eca2fb7afd6e7a"
@@ -632,7 +632,7 @@
     "https://www.githubstatus.com/incidents/71tl7pkqysgw": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:28.509560Z",
+      "fetched_at": "2026-12-07T15:01:03.837660Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "626c461de7457c4e"
@@ -654,7 +654,7 @@
     "https://www.githubstatus.com/incidents/89gkzpf9fc20": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:28.994492Z",
+      "fetched_at": "2026-12-07T15:01:04.033518Z",
       "components_gliner": [
         "Webhooks"
       ],
@@ -692,7 +692,7 @@
     "https://www.githubstatus.com/incidents/tyjjp463pg91": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:29.670562Z",
+      "fetched_at": "2026-12-07T15:01:04.619464Z",
       "components_gliner": [
         "Git Operations"
       ],
@@ -704,7 +704,7 @@
     "https://www.githubstatus.com/incidents/2fk03fzv6zk0": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:30.255601Z",
+      "fetched_at": "2026-12-07T15:01:05.137157Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -740,7 +740,7 @@
     "https://www.githubstatus.com/incidents/p1rf575rlqml": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:30.801727Z",
+      "fetched_at": "2026-12-07T15:01:05.624048Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "f0716cc988fe8cb1"
@@ -770,7 +770,7 @@
     "https://www.githubstatus.com/incidents/5g8smlrj5ynp": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:31.407281Z",
+      "fetched_at": "2026-12-07T15:01:06.103339Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -789,7 +789,7 @@
     "https://www.githubstatus.com/incidents/6nxmxxqcgmh7": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:32.028859Z",
+      "fetched_at": "2026-12-07T15:01:06.598363Z",
       "components_gliner": [
         "Codespaces"
       ],
@@ -801,7 +801,7 @@
     "https://www.githubstatus.com/incidents/gj9d2m9x4mff": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:32.626642Z",
+      "fetched_at": "2026-12-07T15:01:07.374801Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "40dfa57712509df0"
@@ -844,7 +844,7 @@
     "https://www.githubstatus.com/incidents/9qcwpy3ckdrf": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:33.220298Z",
+      "fetched_at": "2026-12-07T15:01:07.567819Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "19d08b754ec81221"
@@ -859,7 +859,7 @@
     "https://www.githubstatus.com/incidents/sd4v95zxm3np": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:33.719844Z",
+      "fetched_at": "2026-12-07T15:01:08.086376Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e8d44f18314b270a"
@@ -867,7 +867,7 @@
     "https://www.githubstatus.com/incidents/p7mzl65jm7q3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:34.176288Z",
+      "fetched_at": "2026-12-07T15:01:08.557109Z",
       "components_gliner": [
         "Pages"
       ],
@@ -879,7 +879,7 @@
     "https://www.githubstatus.com/incidents/hw33b7tc1lv2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:36.882817Z",
+      "fetched_at": "2026-12-07T15:01:09.056844Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b62a4683a7f335c3"
@@ -887,7 +887,7 @@
     "https://www.githubstatus.com/incidents/3l5g70d16ldz": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:37.493943Z",
+      "fetched_at": "2026-12-07T15:01:09.503308Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8dd8d130ce105012"
@@ -895,7 +895,7 @@
     "https://www.githubstatus.com/incidents/crd2y6xy6knn": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:38.073321Z",
+      "fetched_at": "2026-12-07T15:01:09.976562Z",
       "components_gliner": [
         "Actions"
       ],
@@ -907,7 +907,7 @@
     "https://www.githubstatus.com/incidents/kkm7hd89m0yt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:38.668888Z",
+      "fetched_at": "2026-12-07T15:01:10.489351Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -919,7 +919,7 @@
     "https://www.githubstatus.com/incidents/x10xvvl5kk4q": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:39.179930Z",
+      "fetched_at": "2026-12-07T15:01:11.104272Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -931,7 +931,7 @@
     "https://www.githubstatus.com/incidents/txt7rjw95rhx": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:39.672269Z",
+      "fetched_at": "2026-12-07T15:01:11.686940Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "62ebe6a33bf50825"
@@ -939,7 +939,7 @@
     "https://www.githubstatus.com/incidents/zltys99f2lgq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:40.204248Z",
+      "fetched_at": "2026-12-07T15:01:12.185902Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "33ac2c7f9a799e1c"
@@ -947,7 +947,7 @@
     "https://www.githubstatus.com/incidents/djpyjb19cfjd": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:40.785473Z",
+      "fetched_at": "2026-12-07T15:01:12.609288Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "78afcb44cca1253c"
@@ -955,7 +955,7 @@
     "https://www.githubstatus.com/incidents/f9rjhk3zh62b": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:41.062238Z",
+      "fetched_at": "2026-12-07T15:01:13.054770Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -974,7 +974,7 @@
     "https://www.githubstatus.com/incidents/c66qtgw0r1lk": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:41.653277Z",
+      "fetched_at": "2026-12-07T15:01:13.526821Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4ec6d989d00967d4"
@@ -982,7 +982,7 @@
     "https://www.githubstatus.com/incidents/8pk9qxksg7cj": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:42.232637Z",
+      "fetched_at": "2026-12-07T15:01:14.084491Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -994,7 +994,7 @@
     "https://www.githubstatus.com/incidents/j3byj17b8m1t": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:42.844388Z",
+      "fetched_at": "2026-12-07T15:01:14.572492Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1049,7 +1049,7 @@
     "https://www.githubstatus.com/incidents/qjbc2h6dfyvc": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:43.140310Z",
+      "fetched_at": "2026-12-07T15:01:15.145494Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "bc124d03d5905b5f"
@@ -1065,7 +1065,7 @@
     "https://www.githubstatus.com/incidents/j630wwvgw9kb": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:43.690837Z",
+      "fetched_at": "2026-12-07T15:01:15.338352Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9f1449cb38fdca3b"
@@ -1091,7 +1091,7 @@
     "https://www.githubstatus.com/incidents/j2fdyn2v9df9": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:44.271589Z",
+      "fetched_at": "2026-12-07T15:01:15.769083Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0819056e2f066c9c"
@@ -1132,7 +1132,7 @@
     "https://www.githubstatus.com/incidents/2cl0fjn559ty": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:44.941497Z",
+      "fetched_at": "2026-12-07T15:01:16.302992Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "5c6d1f42cd95e0a1"
@@ -1163,7 +1163,7 @@
     "https://www.githubstatus.com/incidents/mj067hg9slb4": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:45.594789Z",
+      "fetched_at": "2026-12-07T15:01:16.802861Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "58fa01afbd8e1fe7"
@@ -1185,7 +1185,7 @@
     "https://www.githubstatus.com/incidents/n3vgjzqv7d18": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:46.200487Z",
+      "fetched_at": "2026-12-07T15:01:17.339733Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8ac6f1f46fe39b48"
@@ -1193,7 +1193,7 @@
     "https://www.githubstatus.com/incidents/ffh1r1w0hj6h": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:46.639172Z",
+      "fetched_at": "2026-12-07T15:01:17.750989Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -1201,7 +1201,7 @@
     "https://www.githubstatus.com/incidents/3kjv06tdxxfn": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:47.253676Z",
+      "fetched_at": "2026-12-07T15:01:17.946067Z",
       "components_gliner": [
         "API Requests"
       ],
@@ -1227,7 +1227,7 @@
     "https://www.githubstatus.com/incidents/6kcgrd38691w": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:47.852030Z",
+      "fetched_at": "2026-12-07T15:01:18.411191Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8349bb1c25aa831d"
@@ -1250,7 +1250,7 @@
     "https://www.githubstatus.com/incidents/nv48dwqdzd54": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:48.433708Z",
+      "fetched_at": "2026-12-07T15:01:18.877214Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "f00157bf2c0e7130"
@@ -1258,7 +1258,7 @@
     "https://www.githubstatus.com/incidents/pm0l7tdd6nyk": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:49.053134Z",
+      "fetched_at": "2026-12-07T15:01:19.371983Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "98a0ab65792a8106"
@@ -1266,7 +1266,7 @@
     "https://www.githubstatus.com/incidents/xcn454p4wqtz": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:49.638374Z",
+      "fetched_at": "2026-12-07T15:01:19.855194Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "237ab8d5860982b5"
@@ -1274,7 +1274,7 @@
     "https://www.githubstatus.com/incidents/t291vx7m731z": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:50.227953Z",
+      "fetched_at": "2026-12-07T15:01:20.385115Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "c757848f5ae54933"
@@ -1282,7 +1282,7 @@
     "https://www.githubstatus.com/incidents/0s5rb1l03m76": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:50.887298Z",
+      "fetched_at": "2026-12-07T15:01:20.890395Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1315,7 +1315,7 @@
     "https://www.githubstatus.com/incidents/9f6pfjj0scrd": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:51.509235Z",
+      "fetched_at": "2026-12-07T15:01:21.401202Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "121e954114ad1d37"
@@ -1323,7 +1323,7 @@
     "https://www.githubstatus.com/incidents/kk58nfytx0c7": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:52.089257Z",
+      "fetched_at": "2026-12-07T15:01:21.923745Z",
       "components_gliner": [
         "API Requests"
       ],
@@ -1355,7 +1355,7 @@
     "https://www.githubstatus.com/incidents/g8rmr5p85tzv": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:52.618994Z",
+      "fetched_at": "2026-12-07T15:01:22.403607Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -1363,7 +1363,7 @@
     "https://www.githubstatus.com/incidents/vs7qnzbydz2p": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:53.256778Z",
+      "fetched_at": "2026-12-07T15:01:23.076795Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "55fc15973588e429"
@@ -1392,7 +1392,7 @@
     "https://www.githubstatus.com/incidents/v61nk2fpysnq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:53.852298Z",
+      "fetched_at": "2026-12-07T15:01:23.522135Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "1df40bec5f0d6649"
@@ -1414,7 +1414,7 @@
     "https://www.githubstatus.com/incidents/n7hf73qtpz2l": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:54.432491Z",
+      "fetched_at": "2026-12-07T15:01:23.719336Z",
       "components_gliner": [
         "Git Operations"
       ],
@@ -1426,7 +1426,7 @@
     "https://www.githubstatus.com/incidents/jkll48jj78zv": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:54.966685Z",
+      "fetched_at": "2026-12-07T15:01:24.128122Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4bc6b603165b38af"
@@ -1434,7 +1434,7 @@
     "https://www.githubstatus.com/incidents/t6fcxny6yf14": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:55.545031Z",
+      "fetched_at": "2026-12-07T15:01:24.618252Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -1446,7 +1446,7 @@
     "https://www.githubstatus.com/incidents/jlhnszknd9pj": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:56.133980Z",
+      "fetched_at": "2026-12-07T15:01:25.095099Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "811d3cafa396f711"
@@ -1454,7 +1454,7 @@
     "https://www.githubstatus.com/incidents/pch0flk719dj": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:56.621430Z",
+      "fetched_at": "2026-12-07T15:01:25.593951Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1474,7 +1474,7 @@
     "https://www.githubstatus.com/incidents/6hygvwpw2vr3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:57.176299Z",
+      "fetched_at": "2026-12-07T15:01:26.296512Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "58fdf5e245612dab"
@@ -1496,7 +1496,7 @@
     "https://www.githubstatus.com/incidents/0xpyl7hs9hm6": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:57.662034Z",
+      "fetched_at": "2026-12-07T15:01:26.772076Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3613883295fcde5d"
@@ -1518,7 +1518,7 @@
     "https://www.githubstatus.com/incidents/htcm010tcwjq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:58.245953Z",
+      "fetched_at": "2026-12-07T15:01:27.245702Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "467fccb03beeca54"
@@ -1526,7 +1526,7 @@
     "https://www.githubstatus.com/incidents/l0brgg302bf5": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:58.786646Z",
+      "fetched_at": "2026-12-07T15:01:27.780090Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "186a07aee6704a13"
@@ -1534,7 +1534,7 @@
     "https://www.githubstatus.com/incidents/br7kz68t38cl": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:59.269690Z",
+      "fetched_at": "2026-12-07T15:01:28.186163Z",
       "components_gliner": [
         "Codespaces"
       ],
@@ -1553,7 +1553,7 @@
     "https://www.githubstatus.com/incidents/3bmqzkljz8s3": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:59.739145Z",
+      "fetched_at": "2026-12-07T15:01:28.697276Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "1bbe972ad235ba89"
@@ -1561,7 +1561,7 @@
     "https://www.githubstatus.com/incidents/ql19qqqmdf99": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:00.329038Z",
+      "fetched_at": "2026-12-07T15:01:29.081443Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "52059840d1728f17"
@@ -1577,7 +1577,7 @@
     "https://www.githubstatus.com/incidents/zzl9nl31lb35": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:00.908343Z",
+      "fetched_at": "2026-12-07T15:01:29.592311Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "5740654420230694"
@@ -1592,7 +1592,7 @@
     "https://www.githubstatus.com/incidents/cg3wwz9dw5dg": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:01.595965Z",
+      "fetched_at": "2026-12-07T15:01:30.096367Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2ca0d964d64c43ee"
@@ -1614,7 +1614,7 @@
     "https://www.githubstatus.com/incidents/k95d6yq4tmly": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:02.239471Z",
+      "fetched_at": "2026-12-07T15:01:30.592820Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6a0aca74199fcefe"
@@ -1622,7 +1622,7 @@
     "https://www.githubstatus.com/incidents/3hdjjpkvz895": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:02.794986Z",
+      "fetched_at": "2026-12-07T15:01:31.093176Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4aebea91bc0cfca3"
@@ -1630,7 +1630,7 @@
     "https://www.githubstatus.com/incidents/r6fc6tyzr430": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:03.256841Z",
+      "fetched_at": "2026-12-07T15:01:31.490778Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "f65addd80782e4cc"
@@ -1638,7 +1638,7 @@
     "https://www.githubstatus.com/incidents/n4fpndtvbmwb": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:03.849380Z",
+      "fetched_at": "2026-12-07T15:01:32.002293Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1680,7 +1680,7 @@
     "https://www.githubstatus.com/incidents/40730vhmg6y8": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:04.369545Z",
+      "fetched_at": "2026-12-07T15:01:32.434994Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9b956e52c530a5f1"
@@ -1695,7 +1695,7 @@
     "https://www.githubstatus.com/incidents/qkr3gcys0lzx": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:04.962895Z",
+      "fetched_at": "2026-12-07T15:01:33.333043Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1707,7 +1707,7 @@
     "https://www.githubstatus.com/incidents/lctp4bzd37h2": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:05.445316Z",
+      "fetched_at": "2026-12-07T15:01:33.829496Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1719,7 +1719,7 @@
     "https://www.githubstatus.com/incidents/vkr22005hg0x": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:05.900763Z",
+      "fetched_at": "2026-12-07T15:01:34.112783Z",
       "components_gliner": [
         "Actions"
       ],
@@ -1760,7 +1760,7 @@
     "https://www.githubstatus.com/incidents/d5t56pdnjxhd": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:06.436736Z",
+      "fetched_at": "2026-12-07T15:01:34.609359Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -1779,7 +1779,7 @@
     "https://www.githubstatus.com/incidents/qdh0m7tdrh80": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:29.511056Z",
+      "fetched_at": "2026-12-07T15:00:07.199816Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "113810f755cd9112"
@@ -1787,7 +1787,7 @@
     "https://www.githubstatus.com/incidents/n2vqnsg14tw2": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:30.142918Z",
+      "fetched_at": "2026-12-07T15:00:08.565999Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "248be4e331eeb886"
@@ -1886,7 +1886,7 @@
     "https://www.githubstatus.com/incidents/rw3k5dz04rqj": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:30.657821Z",
+      "fetched_at": "2026-12-07T15:00:09.897275Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e8f22c9afea6b47e"
@@ -2028,7 +2028,7 @@
     "https://www.githubstatus.com/incidents/33gh4sqgw547": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:31.190651Z",
+      "fetched_at": "2026-12-07T15:00:11.056689Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "659af67ca4958b5c"
@@ -2173,7 +2173,7 @@
     "https://www.githubstatus.com/incidents/pz0bvrjx9ztp": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:31.736986Z",
+      "fetched_at": "2026-12-07T15:00:12.321127Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "802417fc4f5373f6"
@@ -2188,7 +2188,7 @@
     "https://www.githubstatus.com/incidents/8blgv351d71j": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:32.282846Z",
+      "fetched_at": "2026-12-07T15:00:12.817254Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "de1e366a43c0d857"
@@ -2210,7 +2210,7 @@
     "https://www.githubstatus.com/incidents/v5bcd4pzckky": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:32.811335Z",
+      "fetched_at": "2026-12-07T15:00:14.855277Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b3ebf25f1e09983b"
@@ -2260,7 +2260,7 @@
     "https://www.githubstatus.com/incidents/6w7lf30qkgqq": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:33.502596Z",
+      "fetched_at": "2026-12-07T15:00:15.352150Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "5242ae729c32bd49"
@@ -2361,7 +2361,7 @@
     "https://www.githubstatus.com/incidents/lpslbfcw2czs": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:34.124281Z",
+      "fetched_at": "2026-12-07T15:00:15.794310Z",
       "components_gliner": [
         "API Requests"
       ],
@@ -2395,7 +2395,7 @@
     "https://www.githubstatus.com/incidents/3ktldkb3r6f8": {
       "impact": "maintenance",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:34.715208Z",
+      "fetched_at": "2026-12-07T15:00:16.415215Z",
       "components_gliner": [
         "API Requests"
       ],
@@ -2436,7 +2436,7 @@
     "https://www.githubstatus.com/incidents/jrzkpt9g8zm6": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:35.343742Z",
+      "fetched_at": "2026-12-07T15:00:17.848852Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e1f156c0c6104592"
@@ -2517,7 +2517,7 @@
     "https://www.githubstatus.com/incidents/f6nzhphqf37p": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:36.021537Z",
+      "fetched_at": "2026-12-07T15:00:18.791777Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "f59c088ba01bfd93"
@@ -2563,7 +2563,7 @@
     "https://www.githubstatus.com/incidents/d5158f5wh1ly": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:36.595323Z",
+      "fetched_at": "2026-12-07T15:00:19.178442Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "eca5f6936ae11e15"
@@ -2727,7 +2727,7 @@
     "https://www.githubstatus.com/incidents/1cdsggtd2q5k": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:37.187813Z",
+      "fetched_at": "2026-12-07T15:00:19.775557Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "29355ff22a164c48"
@@ -2735,7 +2735,7 @@
     "https://www.githubstatus.com/incidents/ll8gxx3svld7": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:37.768793Z",
+      "fetched_at": "2026-12-07T15:00:20.836938Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4225c5665c487593"
@@ -2888,7 +2888,7 @@
     "https://www.githubstatus.com/incidents/sr7zptjd0b07": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:38.366942Z",
+      "fetched_at": "2026-12-07T15:00:21.292483Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "61f0af08e61f2553"
@@ -3265,7 +3265,7 @@
     "https://www.githubstatus.com/incidents/psdymfgt6p7q": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:38.866109Z",
+      "fetched_at": "2026-12-07T15:00:21.782687Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "91b96681cb3e6709"
@@ -3376,7 +3376,7 @@
     "https://www.githubstatus.com/incidents/98fs1552d2nw": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:39.469166Z",
+      "fetched_at": "2026-12-07T15:00:22.409220Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b6f60696071eb4e8"
@@ -3435,7 +3435,7 @@
     "https://www.githubstatus.com/incidents/sz8pjjhzcy3t": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:39.968828Z",
+      "fetched_at": "2026-12-07T15:00:23.276513Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "965224ef9d1f73fb"
@@ -3464,7 +3464,7 @@
     "https://www.githubstatus.com/incidents/nj39bg7wbgdq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:40.607887Z",
+      "fetched_at": "2026-12-07T15:00:23.471372Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "ca2b6689ae375521"
@@ -3509,7 +3509,7 @@
     "https://www.githubstatus.com/incidents/99rhjnxq99tp": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:41.217532Z",
+      "fetched_at": "2026-12-07T15:00:24.115426Z",
       "components_gliner": [
         "Codespaces"
       ],
@@ -3535,7 +3535,7 @@
     "https://www.githubstatus.com/incidents/cbhwcvtkfr34": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:41.887093Z",
+      "fetched_at": "2026-12-07T15:00:24.914825Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "347ec86fd469b079"
@@ -3644,7 +3644,7 @@
     "https://www.githubstatus.com/incidents/ndjt4zhsr7q9": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:42.498758Z",
+      "fetched_at": "2026-12-07T15:00:25.382291Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "7a24a0d26d32fea4"
@@ -3777,7 +3777,7 @@
     "https://www.githubstatus.com/incidents/knl5pxnx0byt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:43.130169Z",
+      "fetched_at": "2026-12-07T15:00:25.913270Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9470d41728180b56"
@@ -3785,7 +3785,7 @@
     "https://www.githubstatus.com/incidents/mnv0g944fncw": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:43.683898Z",
+      "fetched_at": "2026-12-07T15:00:26.321889Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -3822,7 +3822,7 @@
     "https://www.githubstatus.com/incidents/dq9m4n5tfyr6": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:44.273318Z",
+      "fetched_at": "2026-12-07T15:00:26.730554Z",
       "components_gliner": [
         "Git Operations",
         "Webhooks",
@@ -3885,7 +3885,7 @@
     "https://www.githubstatus.com/incidents/lt4kyp4tgx45": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:44.884361Z",
+      "fetched_at": "2026-12-07T15:00:27.218523Z",
       "components_gliner": [
         "Pull Requests",
         "Actions"
@@ -3899,7 +3899,7 @@
     "https://www.githubstatus.com/incidents/1h37j1mb9xnx": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:45.438099Z",
+      "fetched_at": "2026-12-07T15:00:27.815222Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e582f327d3621d44"
@@ -3914,7 +3914,7 @@
     "https://www.githubstatus.com/incidents/1ksntt4bk3bq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:46.037474Z",
+      "fetched_at": "2026-12-07T15:00:28.391256Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4808519739d994cb"
@@ -3922,7 +3922,7 @@
     "https://www.githubstatus.com/incidents/zzy7pdshgqk0": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:46.307142Z",
+      "fetched_at": "2026-12-07T15:00:28.821100Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "03fcbf49ffebfd05"
@@ -3937,7 +3937,7 @@
     "https://www.githubstatus.com/incidents/dxthh9653wkk": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:46.870820Z",
+      "fetched_at": "2026-12-07T15:00:29.299690Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "cbd06c9853e2d8ff"
@@ -3974,7 +3974,7 @@
     "https://www.githubstatus.com/incidents/bsk6hmj0d7nv": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:47.439563Z",
+      "fetched_at": "2026-12-07T15:00:29.906433Z",
       "components_gliner": [
         "Pull Requests",
         "Actions"
@@ -3988,7 +3988,7 @@
     "https://www.githubstatus.com/incidents/g6drnqm54qd4": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:48.031749Z",
+      "fetched_at": "2026-12-07T15:00:31.670855Z",
       "components_gliner": [
         "Pages"
       ],
@@ -4000,7 +4000,7 @@
     "https://www.githubstatus.com/incidents/5y8b8lsqbbyq": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:48.606000Z",
+      "fetched_at": "2026-12-07T15:00:32.531654Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e554f9fc1a797982"
@@ -4008,7 +4008,7 @@
     "https://www.githubstatus.com/incidents/7k5wl5j4f1t4": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:49.278091Z",
+      "fetched_at": "2026-12-07T15:00:33.039642Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8d0367c6cd105e32"
@@ -4061,7 +4061,7 @@
     "https://www.githubstatus.com/incidents/f9ntcnd3fdvs": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:49.885441Z",
+      "fetched_at": "2026-12-07T15:00:33.431901Z",
       "components_gliner": [
         "Packages"
       ],
@@ -4168,7 +4168,7 @@
     "https://www.githubstatus.com/incidents/syg5c6b5ls76": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:50.591111Z",
+      "fetched_at": "2026-12-07T15:00:33.889549Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "347ec86fd469b079"
@@ -4195,7 +4195,7 @@
     "https://www.githubstatus.com/incidents/6tgmk1j7b4rn": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:51.256972Z",
+      "fetched_at": "2026-12-07T15:00:34.450461Z",
       "components_gliner": [
         "Packages"
       ],
@@ -4241,7 +4241,7 @@
     "https://www.githubstatus.com/incidents/b6f4j9ljz9r6": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:51.930295Z",
+      "fetched_at": "2026-12-07T15:00:34.655344Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "36811453d32d8e55"
@@ -4296,7 +4296,7 @@
     "https://www.githubstatus.com/incidents/84bxn520qg2m": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:52.576973Z",
+      "fetched_at": "2026-12-07T15:00:35.054159Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3b269c45ffbbfd7d"
@@ -4304,7 +4304,7 @@
     "https://www.githubstatus.com/incidents/6wlqmlpsn6by": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:53.227042Z",
+      "fetched_at": "2026-12-07T15:00:35.271682Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "17d68023042e2127"
@@ -4335,7 +4335,7 @@
     "https://www.githubstatus.com/incidents/bfkxf0w61z1n": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:53.821582Z",
+      "fetched_at": "2026-12-07T15:00:35.846086Z",
       "components_gliner": [
         "Actions"
       ],
@@ -4354,7 +4354,7 @@
     "https://www.githubstatus.com/incidents/915nn7rmqth9": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:54.312756Z",
+      "fetched_at": "2026-12-07T15:00:36.349848Z",
       "components_gliner": [
         "Pages"
       ],
@@ -4416,7 +4416,7 @@
     "https://www.githubstatus.com/incidents/k1mlxlmdhqqp": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:54.917724Z",
+      "fetched_at": "2026-12-07T15:00:36.846941Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "de4b8427c961c87a"
@@ -4431,7 +4431,7 @@
     "https://www.githubstatus.com/incidents/538zgs80s3zg": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:55.515622Z",
+      "fetched_at": "2026-12-07T15:00:37.420587Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "ac1e2d0bfdfff7fb"
@@ -4468,7 +4468,7 @@
     "https://www.githubstatus.com/incidents/8532wfbvwqgr": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:56.274992Z",
+      "fetched_at": "2026-12-07T15:00:37.969047Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "efde571e35e15434"
@@ -4506,7 +4506,7 @@
     "https://www.githubstatus.com/incidents/p55k2jdgsrgc": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:56.866230Z",
+      "fetched_at": "2026-12-07T15:00:38.713628Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -4550,7 +4550,7 @@
     "https://www.githubstatus.com/incidents/4s161kygs873": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:57.375021Z",
+      "fetched_at": "2026-12-07T15:00:39.244397Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -4562,7 +4562,7 @@
     "https://www.githubstatus.com/incidents/n2969465tx0b": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:57.959552Z",
+      "fetched_at": "2026-12-07T15:00:39.646492Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "ca5dcef0ea4793ab"
@@ -4570,7 +4570,7 @@
     "https://www.githubstatus.com/incidents/q1yjht6mt3zn": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:58.559564Z",
+      "fetched_at": "2026-12-07T15:00:40.063121Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0c51b9d6fa2f957c"
@@ -4585,7 +4585,7 @@
     "https://www.githubstatus.com/incidents/y0gqch2dhw5l": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:12:59.163679Z",
+      "fetched_at": "2026-12-07T15:00:40.585034Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6bdc2add93d035c8"
@@ -4607,7 +4607,7 @@
     "https://www.githubstatus.com/incidents/cr44n0knc7xj": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:00.252915Z",
+      "fetched_at": "2026-12-07T15:00:41.104787Z",
       "components_gliner": [
         "Pages"
       ],
@@ -4619,7 +4619,7 @@
     "https://www.githubstatus.com/incidents/1kn4kywmvgz4": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:00.765013Z",
+      "fetched_at": "2026-12-07T15:00:41.555122Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -4631,7 +4631,7 @@
     "https://www.githubstatus.com/incidents/fnj6l879tbtw": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:01.604257Z",
+      "fetched_at": "2026-12-07T15:00:41.756215Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9acab83405ef12ae"
@@ -4697,7 +4697,7 @@
     "https://www.githubstatus.com/incidents/345t4sjty6q3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:02.268665Z",
+      "fetched_at": "2026-12-07T15:00:42.185799Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "418c00c4807edcd4"
@@ -4705,7 +4705,7 @@
     "https://www.githubstatus.com/incidents/djwfzglh2dyq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:02.891758Z",
+      "fetched_at": "2026-12-07T15:00:42.830626Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8d732a579d7944b9"
@@ -4713,7 +4713,7 @@
     "https://www.githubstatus.com/incidents/9dyp7zt86rp5": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:03.159056Z",
+      "fetched_at": "2026-12-07T15:00:43.325112Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a5d8d08deac81b8a"
@@ -4738,7 +4738,7 @@
     "https://www.githubstatus.com/incidents/r3x7x31k7nn1": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:03.757715Z",
+      "fetched_at": "2026-12-07T15:00:43.821448Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "840dfdb741834e36"
@@ -4783,7 +4783,7 @@
     "https://www.githubstatus.com/incidents/wlb83pxg009y": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:04.198444Z",
+      "fetched_at": "2026-12-07T15:00:44.219614Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a334f4df7f146f07"
@@ -4813,7 +4813,7 @@
     "https://www.githubstatus.com/incidents/xy3hrpmg4r3k": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:04.821421Z",
+      "fetched_at": "2026-12-07T15:00:44.677207Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "cbde1305a557542c"
@@ -4828,7 +4828,7 @@
     "https://www.githubstatus.com/incidents/17yzcr45rg2x": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:05.396032Z",
+      "fetched_at": "2026-12-07T15:00:45.118722Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -4840,7 +4840,7 @@
     "https://www.githubstatus.com/incidents/b85tj3x6n4vz": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:06.044317Z",
+      "fetched_at": "2026-12-07T15:00:45.649858Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0cbecff23ec32d83"
@@ -4848,7 +4848,7 @@
     "https://www.githubstatus.com/incidents/dnq4lp93t62f": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:06.632947Z",
+      "fetched_at": "2026-12-07T15:00:46.157059Z",
       "components_gliner": [
         "Issues"
       ],
@@ -4860,7 +4860,7 @@
     "https://www.githubstatus.com/incidents/nbscbkxwxjrx": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:07.175630Z",
+      "fetched_at": "2026-12-07T15:00:46.716685Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -4872,7 +4872,7 @@
     "https://www.githubstatus.com/incidents/ltyqfp67463z": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:07.785111Z",
+      "fetched_at": "2026-12-07T15:00:47.259869Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d7b42c51d3eed21c"
@@ -4894,7 +4894,7 @@
     "https://www.githubstatus.com/incidents/qq1m7mqcl6zk": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:08.364799Z",
+      "fetched_at": "2026-12-07T15:00:47.825200Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "11219d0b6ffe0656"
@@ -4902,7 +4902,7 @@
     "https://www.githubstatus.com/incidents/v4d2jbm842p4": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:09.075585Z",
+      "fetched_at": "2026-12-07T15:00:48.374057Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d8122149d790f5be"
@@ -4919,7 +4919,7 @@
     "https://www.githubstatus.com/incidents/lbdsk3990lz5": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:09.650139Z",
+      "fetched_at": "2026-12-07T15:00:48.762375Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -4941,7 +4941,7 @@
     "https://www.githubstatus.com/incidents/d33mtmnttgsh": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:10.150271Z",
+      "fetched_at": "2026-12-07T15:00:49.207787Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e5bb24ffea3a0d11"
@@ -4956,7 +4956,7 @@
     "https://www.githubstatus.com/incidents/5hjghvwvqztc": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:13:10.727978Z",
+      "fetched_at": "2026-12-07T15:00:49.701123Z",
       "components_gliner": [
         "Pages"
       ],
@@ -4996,7 +4996,7 @@
     "https://www.githubstatus.com/incidents/8bcsk6c4prjl": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:07.058375Z",
+      "fetched_at": "2026-12-07T15:01:34.807676Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4af84dc1a77ff62a"
@@ -5018,7 +5018,7 @@
     "https://www.githubstatus.com/incidents/zwlfnp5z0r4s": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:07.916747Z",
+      "fetched_at": "2026-12-07T15:01:35.319420Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6a695770fea664bc"
@@ -5033,7 +5033,7 @@
     "https://www.githubstatus.com/incidents/4htf8bgy1xlz": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:08.507000Z",
+      "fetched_at": "2026-12-07T15:01:35.826179Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2b83ac37e7c101a3"
@@ -5065,7 +5065,7 @@
     "https://www.githubstatus.com/incidents/sq20c7lrwjrp": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:09.143860Z",
+      "fetched_at": "2026-12-07T15:01:36.562733Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5077,7 +5077,7 @@
     "https://www.githubstatus.com/incidents/zltcsbhqmvqq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:10.333692Z",
+      "fetched_at": "2026-12-07T15:01:37.147825Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5110,7 +5110,7 @@
     "https://www.githubstatus.com/incidents/6d5kv6l8d8q3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:10.799529Z",
+      "fetched_at": "2026-12-07T15:01:37.647537Z",
       "components_gliner": [
         "Pages",
         "Copilot"
@@ -5131,7 +5131,7 @@
     "https://www.githubstatus.com/incidents/g697qcy5dsks": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:11.399053Z",
+      "fetched_at": "2026-12-07T15:01:38.154232Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "613cd37303a7a1ae"
@@ -5139,7 +5139,7 @@
     "https://www.githubstatus.com/incidents/90hj03y5tj3c": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:11.669253Z",
+      "fetched_at": "2026-12-07T15:01:38.691372Z",
       "components_gliner": [
         "Actions"
       ],
@@ -5172,7 +5172,7 @@
     "https://www.githubstatus.com/incidents/g9mdtzd4rt72": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:12.160570Z",
+      "fetched_at": "2026-12-07T15:01:39.222095Z",
       "components_gliner": [
         "Pull Requests"
       ],
@@ -5239,7 +5239,7 @@
     "https://www.githubstatus.com/incidents/qrlc0jjgw517": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:12.770492Z",
+      "fetched_at": "2026-12-07T15:01:39.728968Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5270,7 +5270,7 @@
     "https://www.githubstatus.com/incidents/54hndjxft5bx": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:13.277356Z",
+      "fetched_at": "2026-12-07T15:01:40.147395Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "600f84980c128110"
@@ -5320,7 +5320,7 @@
     "https://www.githubstatus.com/incidents/7ylfn6fnwgrq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:13.553934Z",
+      "fetched_at": "2026-12-07T15:01:40.680909Z",
       "components_gliner": [
         "Actions"
       ],
@@ -5339,7 +5339,7 @@
     "https://www.githubstatus.com/incidents/5txsjlt9299p": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:14.175751Z",
+      "fetched_at": "2026-12-07T15:01:41.110974Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2f8c7b36c44fbdc1"
@@ -5347,7 +5347,7 @@
     "https://www.githubstatus.com/incidents/1x0f4x1wwqmb": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:14.751615Z",
+      "fetched_at": "2026-12-07T15:01:41.698655Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5359,7 +5359,7 @@
     "https://www.githubstatus.com/incidents/y7kzv1ps2qrm": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:15.319955Z",
+      "fetched_at": "2026-12-07T15:01:42.218413Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5371,7 +5371,7 @@
     "https://www.githubstatus.com/incidents/lvf95rlzkxrr": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:15.854292Z",
+      "fetched_at": "2026-12-07T15:01:42.737868Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "afe286f35003f69a"
@@ -5401,7 +5401,7 @@
     "https://www.githubstatus.com/incidents/zhfdlzldgh51": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:16.388830Z",
+      "fetched_at": "2026-12-07T15:01:43.247329Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e09c826a108fb59a"
@@ -5431,7 +5431,7 @@
     "https://www.githubstatus.com/incidents/jn8kcmg5ydch": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:17.019740Z",
+      "fetched_at": "2026-12-07T15:01:43.728394Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "1460338f777b0203"
@@ -5460,7 +5460,7 @@
     "https://www.githubstatus.com/incidents/kv1lzpgzr9yp": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:17.571918Z",
+      "fetched_at": "2026-12-07T15:01:44.232030Z",
       "components_gliner": [
         "Pages"
       ],
@@ -5521,7 +5521,7 @@
     "https://www.githubstatus.com/incidents/nlmpksjb2ll7": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:18.107836Z",
+      "fetched_at": "2026-12-07T15:01:44.742254Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "41c0b7b6ef9b3f75"
@@ -5572,7 +5572,7 @@
     "https://www.githubstatus.com/incidents/78s4l7y4tn2v": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:19.286669Z",
+      "fetched_at": "2026-12-07T15:01:45.658114Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5584,7 +5584,7 @@
     "https://www.githubstatus.com/incidents/lw6j95nyw3py": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:19.762583Z",
+      "fetched_at": "2026-12-07T15:01:46.232339Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b109c545fbbc4483"
@@ -5615,7 +5615,7 @@
     "https://www.githubstatus.com/incidents/2lh36qcrd7l6": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:20.319436Z",
+      "fetched_at": "2026-12-07T15:01:46.729203Z",
       "components_gliner": [
         "Codespaces"
       ],
@@ -5627,7 +5627,7 @@
     "https://www.githubstatus.com/incidents/8jx0t5c136x2": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:18.688003Z",
+      "fetched_at": "2026-12-07T15:01:45.154098Z",
       "components_gliner": [
         "Webhooks"
       ],
@@ -5653,7 +5653,7 @@
     "https://www.githubstatus.com/incidents/djmkyscrj9jh": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:20.797532Z",
+      "fetched_at": "2026-12-07T15:01:47.093187Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5679,7 +5679,7 @@
     "https://www.githubstatus.com/incidents/9jyjvxkz735j": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:21.372910Z",
+      "fetched_at": "2026-12-07T15:01:47.563480Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4c4514b5ec0c8141"
@@ -5687,7 +5687,7 @@
     "https://www.githubstatus.com/incidents/7vwbds3snh28": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:22.061052Z",
+      "fetched_at": "2026-12-07T15:01:48.071200Z",
       "components_gliner": [
         "Git Operations"
       ],
@@ -5699,7 +5699,7 @@
     "https://www.githubstatus.com/incidents/z7gsp4wd05c5": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:22.778432Z",
+      "fetched_at": "2026-12-07T15:01:48.620588Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2bf1e88cdf993aeb"
@@ -5717,7 +5717,7 @@
     "https://www.githubstatus.com/incidents/9vyj2jwsk8by": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:23.349630Z",
+      "fetched_at": "2026-12-07T15:01:49.112461Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5737,7 +5737,7 @@
     "https://www.githubstatus.com/incidents/2yb2tvwny50l": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:23.973143Z",
+      "fetched_at": "2026-12-07T15:01:49.634977Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a9f6d57768851414"
@@ -5759,7 +5759,7 @@
     "https://www.githubstatus.com/incidents/00h92ct3ggvv": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:24.540750Z",
+      "fetched_at": "2026-12-07T15:01:50.125283Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "d54c6dec2ac01220"
@@ -5767,7 +5767,7 @@
     "https://www.githubstatus.com/incidents/xs2p9z3b73r3": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:25.139947Z",
+      "fetched_at": "2026-12-07T15:01:50.682938Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3cde257c61e3baa9"
@@ -5775,7 +5775,7 @@
     "https://www.githubstatus.com/incidents/j3sgbdw2lw3c": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:25.750583Z",
+      "fetched_at": "2026-12-07T15:01:51.201532Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5787,7 +5787,7 @@
     "https://www.githubstatus.com/incidents/d96l71t3h63k": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:26.433729Z",
+      "fetched_at": "2026-12-07T15:01:51.685260Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5799,7 +5799,7 @@
     "https://www.githubstatus.com/incidents/bnvg7qml7krl": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:26.985266Z",
+      "fetched_at": "2026-12-07T15:01:52.192834Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "546633792e744716"
@@ -5807,7 +5807,7 @@
     "https://www.githubstatus.com/incidents/zn1t56bfxdzg": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:27.821821Z",
+      "fetched_at": "2026-12-07T15:01:52.734666Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5819,7 +5819,7 @@
     "https://www.githubstatus.com/incidents/2rqwxl8y7m0j": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:28.387642Z",
+      "fetched_at": "2026-12-07T15:01:53.266042Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5831,7 +5831,7 @@
     "https://www.githubstatus.com/incidents/8hn4vclxz1lq": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:28.939431Z",
+      "fetched_at": "2026-12-07T15:01:53.684807Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "150946de4d086abc"
@@ -5839,7 +5839,7 @@
     "https://www.githubstatus.com/incidents/1ghdqdbyyjmt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:29.499198Z",
+      "fetched_at": "2026-12-07T15:01:53.880977Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5858,7 +5858,7 @@
     "https://www.githubstatus.com/incidents/gldshbt8tvdg": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:30.255954Z",
+      "fetched_at": "2026-12-07T15:01:54.387042Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5884,7 +5884,7 @@
     "https://www.githubstatus.com/incidents/m7pgzw1wlfq7": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:30.831219Z",
+      "fetched_at": "2026-12-07T15:01:54.911431Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "84ecd2fb3d9c72c7"
@@ -5892,7 +5892,7 @@
     "https://www.githubstatus.com/incidents/b4235qyfzx2z": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:31.497559Z",
+      "fetched_at": "2026-12-07T15:01:55.106186Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3fdcfaf1dba9e757"
@@ -5900,7 +5900,7 @@
     "https://www.githubstatus.com/incidents/8790jgb3ky6t": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:31.996207Z",
+      "fetched_at": "2026-12-07T15:01:55.638022Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -5938,7 +5938,7 @@
     "https://www.githubstatus.com/incidents/40f3r1jvjwl2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:32.265323Z",
+      "fetched_at": "2026-12-07T15:01:56.136772Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0360827e95f01381"
@@ -5953,7 +5953,7 @@
     "https://www.githubstatus.com/incidents/3dqg0nhwnxs2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:32.857602Z",
+      "fetched_at": "2026-12-07T15:01:56.557791Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "f5b9d926fc612d53"
@@ -5961,7 +5961,7 @@
     "https://www.githubstatus.com/incidents/vq183jvj6vrw": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:33.346476Z",
+      "fetched_at": "2026-12-07T15:01:56.760141Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6032,7 +6032,7 @@
     "https://www.githubstatus.com/incidents/n8htfgj6wv3t": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:33.955660Z",
+      "fetched_at": "2026-12-07T15:01:57.282243Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "cc75a320393b5ca5"
@@ -6047,7 +6047,7 @@
     "https://www.githubstatus.com/incidents/qp0lxr014sw8": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:34.461786Z",
+      "fetched_at": "2026-12-07T15:01:57.794390Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6074,7 +6074,7 @@
     "https://www.githubstatus.com/incidents/8wxkrmhm6744": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:35.064650Z",
+      "fetched_at": "2026-12-07T15:01:58.301961Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e01c06fa110b10e0"
@@ -6082,7 +6082,7 @@
     "https://www.githubstatus.com/incidents/t5mch8tlq6vl": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:35.680239Z",
+      "fetched_at": "2026-12-07T15:01:58.723790Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9ea3c4675c810557"
@@ -6105,7 +6105,7 @@
     "https://www.githubstatus.com/incidents/k5z4d1v1tqmt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:36.909576Z",
+      "fetched_at": "2026-12-07T15:01:59.727120Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a0581359bd58eae3"
@@ -6145,7 +6145,7 @@
     "https://www.githubstatus.com/incidents/ykb44v068g8v": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:36.252065Z",
+      "fetched_at": "2026-12-07T15:01:59.213483Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6157,7 +6157,7 @@
     "https://www.githubstatus.com/incidents/11n51rf8tf27": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:38.213786Z",
+      "fetched_at": "2026-12-07T15:02:00.682522Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "4daa9858d5007c63"
@@ -6172,7 +6172,7 @@
     "https://www.githubstatus.com/incidents/5wdgxw2rvbt3": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:38.769754Z",
+      "fetched_at": "2026-12-07T15:02:01.179559Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "594063e161610b30"
@@ -6180,7 +6180,7 @@
     "https://www.githubstatus.com/incidents/j240y90h4g0r": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:39.374988Z",
+      "fetched_at": "2026-12-07T15:02:01.796874Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0ec6883fe6838c1b"
@@ -6188,7 +6188,7 @@
     "https://www.githubstatus.com/incidents/tf25qs8wdw5h": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:39.888399Z",
+      "fetched_at": "2026-12-07T15:02:02.309757Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3d44038b2e754ff3"
@@ -6196,7 +6196,7 @@
     "https://www.githubstatus.com/incidents/5h5lmbffp07c": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:40.435035Z",
+      "fetched_at": "2026-12-07T15:02:02.718214Z",
       "components_gliner": [
         "Actions",
         "Copilot"
@@ -6210,7 +6210,7 @@
     "https://www.githubstatus.com/incidents/tkqxdgjlm6b5": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:40.873296Z",
+      "fetched_at": "2026-12-07T15:02:03.001780Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "43e2ae69c83f8d20"
@@ -6218,7 +6218,7 @@
     "https://www.githubstatus.com/incidents/2nmfnbknhlnv": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:41.531665Z",
+      "fetched_at": "2026-12-07T15:02:03.445625Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "0681fd598c0013d7"
@@ -6233,7 +6233,7 @@
     "https://www.githubstatus.com/incidents/4843jm0lsls6": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:42.089375Z",
+      "fetched_at": "2026-12-07T15:02:03.929720Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "210aacf5401b90f5"
@@ -6250,7 +6250,7 @@
     "https://www.githubstatus.com/incidents/tm84vy58jq0h": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:37.538616Z",
+      "fetched_at": "2026-12-07T15:02:00.173566Z",
       "components_gliner": [
         "Git Operations"
       ],
@@ -6269,7 +6269,7 @@
     "https://www.githubstatus.com/incidents/jpd6l1jq0r54": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:42.717586Z",
+      "fetched_at": "2026-12-07T15:02:04.469529Z",
       "components_gliner": [
         "Webhooks"
       ],
@@ -6303,7 +6303,7 @@
     "https://www.githubstatus.com/incidents/d9b4dsg8d0r6": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:43.258877Z",
+      "fetched_at": "2026-12-07T15:02:04.977358Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6329,7 +6329,7 @@
     "https://www.githubstatus.com/incidents/5t81zk0vrk3z": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:44.504083Z",
+      "fetched_at": "2026-12-07T15:02:05.667439Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b5da59272fa212ba"
@@ -6337,7 +6337,7 @@
     "https://www.githubstatus.com/incidents/kn7gv3tlfc54": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:43.929790Z",
+      "fetched_at": "2026-12-07T15:02:05.476448Z",
       "components_gliner": [
         "Webhooks"
       ],
@@ -6349,7 +6349,7 @@
     "https://www.githubstatus.com/incidents/9n670kvk0vw9": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:45.076884Z",
+      "fetched_at": "2026-12-07T15:02:06.063732Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8b748f7dd8de2767"
@@ -6367,7 +6367,7 @@
     "https://www.githubstatus.com/incidents/v0b3bpsyvqtk": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:45.636395Z",
+      "fetched_at": "2026-12-07T15:02:06.620414Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a14d5aeb5ea9494c"
@@ -6375,7 +6375,7 @@
     "https://www.githubstatus.com/incidents/0rkjjs2ssp7z": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:46.141125Z",
+      "fetched_at": "2026-12-07T15:02:07.218521Z",
       "components_gliner": [
         "Pull Requests",
         "Copilot"
@@ -6389,7 +6389,7 @@
     "https://www.githubstatus.com/incidents/mc4yx9f8x1hk": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:46.734234Z",
+      "fetched_at": "2026-12-07T15:02:07.730058Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "fd69248608dad8ff"
@@ -6449,7 +6449,7 @@
     "https://www.githubstatus.com/incidents/d35pngcy6sb9": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:47.316561Z",
+      "fetched_at": "2026-12-07T15:02:08.196613Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9c9c58e7c9b4ba17"
@@ -6471,7 +6471,7 @@
     "https://www.githubstatus.com/incidents/ph5nns5y4gxj": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:47.958939Z",
+      "fetched_at": "2026-12-07T15:02:08.610728Z",
       "components_gliner": [
         "Git Operations"
       ],
@@ -6500,7 +6500,7 @@
     "https://www.githubstatus.com/incidents/g40zcbvchny4": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:48.506812Z",
+      "fetched_at": "2026-12-07T15:02:09.120380Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b2d42c77126bc0ec"
@@ -6525,7 +6525,7 @@
     "https://www.githubstatus.com/incidents/594m87r8sw13": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:49.100999Z",
+      "fetched_at": "2026-12-07T15:02:09.523869Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3fb218103fd79b52"
@@ -6580,7 +6580,7 @@
     "https://www.githubstatus.com/incidents/9lsvw3fcpbxm": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:49.530312Z",
+      "fetched_at": "2026-12-07T15:02:09.802808Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "87c49ad9120f9e6c"
@@ -6630,7 +6630,7 @@
     "https://www.githubstatus.com/incidents/9wzhl5jr80jt": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:50.005462Z",
+      "fetched_at": "2026-12-07T15:02:10.377372Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6657,7 +6657,7 @@
     "https://www.githubstatus.com/incidents/s19bth7wzkf7": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:50.529810Z",
+      "fetched_at": "2026-12-07T15:02:10.875522Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6d72ec0c4bb332fb"
@@ -6665,7 +6665,7 @@
     "https://www.githubstatus.com/incidents/1t7x65n7kvt1": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:51.108590Z",
+      "fetched_at": "2026-12-07T15:02:11.378332Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6692,7 +6692,7 @@
     "https://www.githubstatus.com/incidents/lsvy8xsf0gxv": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:51.746462Z",
+      "fetched_at": "2026-12-07T15:02:11.581026Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "ce627f94ea05a780"
@@ -6718,7 +6718,7 @@
     "https://www.githubstatus.com/incidents/pf25whpq58hh": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:52.560399Z",
+      "fetched_at": "2026-12-07T15:02:12.111926Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "cdce985514aa758f"
@@ -6740,7 +6740,7 @@
     "https://www.githubstatus.com/incidents/gx7js8bd0jpz": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:53.050792Z",
+      "fetched_at": "2026-12-07T15:02:12.565987Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2e3f7007470d99d7"
@@ -6748,7 +6748,7 @@
     "https://www.githubstatus.com/incidents/bmpybhnrky3x": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:53.601146Z",
+      "fetched_at": "2026-12-07T15:02:13.078695Z",
       "components_gliner": [
         "Actions",
         "Pages"
@@ -6762,7 +6762,7 @@
     "https://www.githubstatus.com/incidents/bhbcjn4n3jzp": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:53.878329Z",
+      "fetched_at": "2026-12-07T15:02:13.625843Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6774,7 +6774,7 @@
     "https://www.githubstatus.com/incidents/wms44hv62t3p": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:54.444258Z",
+      "fetched_at": "2026-12-07T15:02:14.142601Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "79ca1e9c57df6dab"
@@ -6796,7 +6796,7 @@
     "https://www.githubstatus.com/incidents/hcbtzksccj2f": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:56.286645Z",
+      "fetched_at": "2026-12-07T15:02:14.632627Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "cdca754c853c79b5"
@@ -6827,7 +6827,7 @@
     "https://www.githubstatus.com/incidents/5bn0vk444m1w": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:56.850202Z",
+      "fetched_at": "2026-12-07T15:02:14.829585Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6860,7 +6860,7 @@
     "https://www.githubstatus.com/incidents/r05vk75c594j": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:57.379754Z",
+      "fetched_at": "2026-12-07T15:02:15.503650Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "fc3e9a84a510d59e"
@@ -6868,7 +6868,7 @@
     "https://www.githubstatus.com/incidents/zw1hbx2yyhvr": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:57.912879Z",
+      "fetched_at": "2026-12-07T15:02:15.989166Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6902,7 +6902,7 @@
     "https://www.githubstatus.com/incidents/kzh5j0mt7qwc": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:58.523099Z",
+      "fetched_at": "2026-12-07T15:02:16.184651Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e6d246fb18366551"
@@ -6917,7 +6917,7 @@
     "https://www.githubstatus.com/incidents/bk7zgdcq7s9t": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:59.143882Z",
+      "fetched_at": "2026-12-07T15:02:16.615411Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "615e16a578e2abdd"
@@ -6960,7 +6960,7 @@
     "https://www.githubstatus.com/incidents/1dk955gg3bvz": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:14:59.683558Z",
+      "fetched_at": "2026-12-07T15:02:17.148835Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "a75f5a297e8920e7"
@@ -6968,7 +6968,7 @@
     "https://www.githubstatus.com/incidents/169pg72gg9jr": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:00.227162Z",
+      "fetched_at": "2026-12-07T15:02:17.544103Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -6980,7 +6980,7 @@
     "https://www.githubstatus.com/incidents/dqn46wtvbdzv": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:00.846586Z",
+      "fetched_at": "2026-12-07T15:02:18.117592Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "17a8c1bea40206a6"
@@ -6988,7 +6988,7 @@
     "https://www.githubstatus.com/incidents/c8466lzvnmsv": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:01.519898Z",
+      "fetched_at": "2026-12-07T15:02:18.620299Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b4879d582c3cce40"
@@ -7011,7 +7011,7 @@
     "https://www.githubstatus.com/incidents/2kxnqcxcrr7f": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:01.806547Z",
+      "fetched_at": "2026-12-07T15:02:19.086993Z",
       "components_gliner": [
         "Pages"
       ],
@@ -7061,7 +7061,7 @@
     "https://www.githubstatus.com/incidents/6yk962mhlr3h": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:03.020020Z",
+      "fetched_at": "2026-12-07T15:02:19.499638Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "892580bed36b7700"
@@ -7069,7 +7069,7 @@
     "https://www.githubstatus.com/incidents/vlxrztp88101": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:03.289832Z",
+      "fetched_at": "2026-12-07T15:02:19.991649Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "b5a4abb106835f96"
@@ -7120,7 +7120,7 @@
     "https://www.githubstatus.com/incidents/71y513kjvbzh": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:04.208644Z",
+      "fetched_at": "2026-12-07T15:02:20.539093Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "8e28a190eed018d3"
@@ -7145,7 +7145,7 @@
     "https://www.githubstatus.com/incidents/dnslv7xdl4fj": {
       "impact": "none",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:05.100028Z",
+      "fetched_at": "2026-12-07T15:02:20.953121Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "2748c73a55af21f2"
@@ -7160,7 +7160,7 @@
     "https://www.githubstatus.com/incidents/rn76zdy367m2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:05.649557Z",
+      "fetched_at": "2026-12-07T15:02:21.535327Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3749ea757341987f"
@@ -7185,7 +7185,7 @@
     "https://www.githubstatus.com/incidents/lyyfm7j4pkgl": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:06.826139Z",
+      "fetched_at": "2026-12-07T15:02:22.049588Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "16035ea78abc770d"
@@ -7216,7 +7216,7 @@
     "https://www.githubstatus.com/incidents/tc28c0wzrnpz": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:07.099175Z",
+      "fetched_at": "2026-12-07T15:02:22.540615Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -7279,7 +7279,7 @@
     "https://www.githubstatus.com/incidents/c9px7cw2ghrs": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:07.369715Z",
+      "fetched_at": "2026-12-07T15:02:23.102307Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "093587249e467e32"
@@ -7344,7 +7344,7 @@
     "https://www.githubstatus.com/incidents/nwbjzl7nfrc2": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:07.693662Z",
+      "fetched_at": "2026-12-07T15:02:23.573514Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "e717100c00da6501"
@@ -7388,7 +7388,7 @@
     "https://www.githubstatus.com/incidents/m310qbkfm3ww": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:08.294617Z",
+      "fetched_at": "2026-12-07T15:02:24.088626Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "65728215cfd517cd"
@@ -7403,7 +7403,7 @@
     "https://www.githubstatus.com/incidents/m0wx9qml7yjh": {
       "impact": "critical",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:08.997079Z",
+      "fetched_at": "2026-12-07T15:02:24.591019Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "6638482d21133480"
@@ -7432,7 +7432,7 @@
     "https://www.githubstatus.com/incidents/m0wvf9pt3l0l": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:09.268716Z",
+      "fetched_at": "2026-12-07T15:02:25.096435Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "9edf96e9899b0a12"
@@ -7447,7 +7447,7 @@
     "https://www.githubstatus.com/incidents/q0dkk20h8d4g": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:09.970410Z",
+      "fetched_at": "2026-12-07T15:02:25.707384Z",
       "components_gliner": [
         "Copilot"
       ],
@@ -7459,7 +7459,7 @@
     "https://www.githubstatus.com/incidents/6j7gctcffjyj": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:10.584428Z",
+      "fetched_at": "2026-12-07T15:02:26.227700Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "c93a74e4882407fe"
@@ -7467,7 +7467,7 @@
     "https://www.githubstatus.com/incidents/r2ffm5ty5sfc": {
       "impact": "major",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:11.166281Z",
+      "fetched_at": "2026-12-07T15:02:26.731283Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "3a53cdb135f4ba1f"
@@ -7492,7 +7492,7 @@
     "https://www.githubstatus.com/incidents/fz3np48rbd0h": {
       "impact": "minor",
       "components": null,
-      "fetched_at": "2026-12-06T13:15:11.660552Z",
+      "fetched_at": "2026-12-07T15:02:26.935046Z",
       "components_gliner": null,
       "components_gliner_confidence": {},
       "components_gliner_fp": "654e2390bbb7a720"
