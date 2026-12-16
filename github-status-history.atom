@@ -4,17 +4,17 @@
   <link rel="alternate" type="text/html" href="https://www.githubstatus.com"/>
   <link rel="self" type="application/atom+xml" href="https://www.githubstatus.com/history.atom"/>
   <title>GitHub Status - Incident History</title>
-  <updated>2026-12-14T19:45:23Z</updated>
+  <updated>2026-12-15T23:57:34Z</updated>
   <author>
     <name>GitHub</name>
   </author>
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32236804</id>
     <published>2026-12-13T21:00:32Z</published>
-    <updated>2026-12-13T21:00:32Z</updated>
+    <updated>2026-12-14T21:37:28Z</updated>
     <link rel="alternate" type="text/html" href="https://www.githubstatus.com/incidents/3frb6d8ttxj6"/>
     <title>Incident with Webhooks</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;21:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:47&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating reports of degraded performance for Webhooks &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;21:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure rate of 1.65%. Webhook delivery itself was not affected. The requests were slowed by degraded read performance in one region of our cloud database provider. We mitigated the impact by moving reads to a healthy region. We are working to improve our regional failure detection and failover process to reduce time to mitigation. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:47&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating reports of degraded performance for Webhooks &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32204897</id>
@@ -35,10 +35,10 @@
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32204311</id>
     <published>2026-12-10T16:00:00Z</published>
-    <updated>2026-12-10T16:44:29Z</updated>
+    <updated>2026-12-15T14:33:07Z</updated>
     <link rel="alternate" type="text/html" href="https://www.githubstatus.com/incidents/b88q5hs9vljn"/>
     <title>Incident with Multiple GitHub Services</title>
-    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;16:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available. &lt;/p&gt;</content>
+    <content type="html">&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;10&lt;/var&gt;, &lt;var data-var='time'&gt;16:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - On December 10, 2026, between 15:47 and 15:51 UTC, users experienced errors across GitHub.com, the REST and GraphQL APIs, Git operations over HTTPS, GitHub Actions, GitHub Pages, and package registries. On average, 18% of API requests and 25% of web requests failed, peaking at 60% and 65% respectively at 15:48 UTC. About 0.16% of Actions workflow runs failed to start or complete.&lt;br /&gt;&lt;br /&gt;A brief network disruption in one of our regions overloaded the internal DNS service in several of our application clusters. Services in those clusters could not reach their dependencies until DNS recovered. Service recovered automatically by 15:51 UTC.&lt;br /&gt;&lt;br /&gt;We have since increased the capacity of our internal DNS service in the affected region and enabled it to scale based on memory pressure. We are also reducing how much DNS traffic our applications generate during network disruptions and improving our alerting so we detect this failure faster. &lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:www.githubstatus.com,2005:Incident/32175928</id>
